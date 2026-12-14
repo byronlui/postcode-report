@@ -1,7 +1,7 @@
 # postcode-report
 Initial assessment / Preliminary inspection using free and open data
 
-# 免費仔 free rider：自動安裝及啟動
+# 自動安裝及啟動
 
 如需使用，請自行申請EPC的API Key，需要使用者自行使用GOV.UK ONE賬號申請。
 https://get-energy-performance-data.communities.gov.uk
